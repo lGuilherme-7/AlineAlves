@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Aniversário, Aline 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;1,300;1,400&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============================================================
+       TELA INICIAL
+  ============================================================ -->
+  <section id="intro">
+    <canvas id="particles-canvas"></canvas>
+    <div class="intro-content">
+      <p class="intro-eyebrow">algo especial para você</p>
+      <h1 class="intro-name">Aline</h1>
+      <p class="intro-sub">de alguém que tem muito orgulho de te chamar de irmã.</p>
+      <button id="btn-abrir" class="btn-open">✦ Abrir</button>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SITE PRINCIPAL
+  ============================================================ -->
+  <main id="main-site" class="hidden">
+
+    <!-- ① MOMENTOS — fotos 01, 06, 08, 09 -->
+    <section class="section" id="s-momentos">
+      <p class="section-tag">momentos</p>
+      <div class="timeline-list">
+
+        <article class="tl-item reveal">
+          <div class="tl-img-wrap">
+            <img src="assets/img/01.jpeg" alt="um momento nosso" onerror="this.parentElement.classList.add('no-img')">
+          </div>
+          <div class="tl-text-wrap">
+            <span class="tl-date">2025</span>
+            <p class="tl-caption">a foto que virou memória.</p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-img-wrap">
+            <img src="assets/img/06.jpeg" alt="um momento nosso" onerror="this.parentElement.classList.add('no-img')">
+          </div>
+          <div class="tl-text-wrap">
+            <span class="tl-date">2025</span>
+            <p class="tl-caption">a gente junto, de novo. como sempre.</p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-img-wrap">
+            <img src="assets/img/08.jpeg" alt="um momento nosso" onerror="this.parentElement.classList.add('no-img')">
+          </div>
+          <div class="tl-text-wrap">
+            <span class="tl-date">2025</span>
+            <p class="tl-caption">aquela tarde que a gente não esquece.</p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-img-wrap">
+            <img src="assets/img/09.jpeg" alt="um momento nosso" onerror="this.parentElement.classList.add('no-img')">
+          </div>
+          <div class="tl-text-wrap">
+            <span class="tl-date">2025</span>
+            <p class="tl-caption">mais um capítulo. e ainda tem muita história.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ② POLAROIDS — fotos 02, 03, 04, 05, 07 -->
+    <section class="section section--cream" id="s-polaroids">
+      <p class="section-tag">instantes</p>
+      <div class="polaroid-grid">
+
+        <div class="polaroid reveal" style="--rot:-3deg;--delay:0s">
+          <img src="assets/img/02.jpeg" alt="" onerror="this.parentElement.classList.add('no-img')">
+          <p class="polaroid-caption"></p>
+        </div>
+
+       <div class="polaroid reveal" style="--rot:-2deg;--delay:.28s">
+          <img src="assets/img/07.jpeg" alt="" onerror="this.parentElement.classList.add('no-img')">
+          <p class="polaroid-caption"></p>
+        </div>
+        
+        <div class="polaroid reveal" style="--rot:-1.5deg;--delay:.14s">
+          <img src="assets/img/04.jpeg" alt="" onerror="this.parentElement.classList.add('no-img')">
+          <p class="polaroid-caption"></p>
+        </div>
+
+        <div class="polaroid reveal" style="--rot:3deg;--delay:.21s">
+          <img src="assets/img/05.jpeg" alt="" onerror="this.parentElement.classList.add('no-img')">
+          <p class="polaroid-caption"></p>
+        </div>
+
+        
+
+      </div>
+    </section>
+
+    <!-- ③ VÍDEO -->
+    <section class="section section--dark" id="s-video">
+      <p class="section-tag light">um momento em movimento</p>
+      <div class="video-stage reveal">
+        <video src="assets/video/01.mp4" playsinline muted loop controls class="video-feature"></video>
+      </div>
+    </section>
+
+    <!-- ④ MÚSICAS -->
+    <section class="section" id="s-musicas">
+      <p class="section-tag">músicas que me lembram você</p>
+      <div class="tracks-list">
+
+        <div class="track-item reveal">
+          <div class="track-info">
+            <span class="track-artist">Lana Del Rey</span>
+            <span class="track-name">Video Games</span>
+            <p class="track-why">essa toca e eu lembro de você. não sei explicar direito, mas é assim.</p>
+          </div>
+          <button class="track-play" data-track="0" aria-label="Tocar Video Games">▶</button>
+          <audio data-audio="0" loop src="assets/music/lana.mp3"></audio>
+        </div>
+
+        <div class="track-item reveal">
+          <div class="track-info">
+            <span class="track-artist">Marvin Gaye</span>
+            <span class="track-name">Distant Lover</span>
+            <p class="track-why">distância não muda o que a gente construiu. essa música me lembra disso.</p>
+          </div>
+          <button class="track-play" data-track="1" aria-label="Tocar Distant Lover">▶</button>
+          <audio data-audio="1" loop src="assets/music/Marvin.mp3"></audio>
+        </div>
+
+        <div class="track-item reveal">
+          <div class="track-info">
+            <span class="track-artist">Brent Faiyaz</span>
+            <span class="track-name">Target on My Chest</span>
+            <p class="track-why">coloco tudo em risco. por você, sempre.</p>
+          </div>
+          <button class="track-play" data-track="2" aria-label="Tocar Target on My Chest">▶</button>
+          <audio data-audio="2" loop src="assets/music/brent.mp3"></audio>
+        </div>
+
+      </div>
+
+      <!-- versos aparecem aqui -->
+      <div id="ly-stage" class="ly-stage hidden">
+        <p id="ly-verse" class="ly-verse"></p>
+        <p id="ly-tl" class="ly-tl"></p>
+      </div>
+    </section>
+
+    <!-- ⑤ CONVERSAS -->
+    <section class="section section--cream" id="s-chat">
+      <p class="section-tag">uma conversa que guardei</p>
+      <div class="chat-wrap">
+
+        <!-- bolhas — você à direita -->
+        <div class="bubble bubble--me reveal-chat" data-delay="0">
+          falava pras meninas que sentia falta da sua amizade
+        </div>
+        <div class="bubble bubble--me reveal-chat" data-delay="400">
+          vou sempre estar aqui por você
+        </div>
+        <div class="bubble bubble--her reveal-chat" data-delay="900">
+          também amo nossa amizade 💖
+        </div>
+        <div class="bubble bubble--me reveal-chat" data-delay="1400">
+          espero que as consequências da vida não mude nossa amizade
+        </div>
+        <div class="bubble bubble--her reveal-chat" data-delay="1900">
+          eu também espero muito isso 🥺
+        </div>
+        <div class="bubble bubble--me reveal-chat" data-delay="2400">
+          amo ter sua amizade
+        </div>
+        <div class="bubble bubble--me reveal-chat" data-delay="2900">
+          você não sabe a falta que faz
+        </div>
+        <div class="bubble bubble--her reveal-chat" data-delay="3400">
+          você faz falta também 💕
+        </div>
+        <div class="bubble bubble--me reveal-chat" data-delay="3900">
+          queria muito estar ao seu lado hoje
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ⑥ CARTA + me.jpeg e tu.jpeg -->
+    <section class="section" id="s-letter">
+      <p class="section-tag">uma carta</p>
+      <div class="letter-layout">
+
+        <div class="letter-photo reveal">
+          <img src="assets/img/me.jpeg" alt="eu" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+
+        <div class="envelope-col">
+          <div id="envelope" class="envelope reveal">
+            <div class="env-flap"></div>
+            <div class="env-body"><span class="env-hint">abrir?</span></div>
+          </div>
+          <div id="letter-content" class="letter-content hidden">
+            <p>Nem toda irmã compartilha o mesmo sangue.</p>
+            <p>Algumas aparecem de surpresa — às vezes por um caminho torto, cheio de idas e vindas — e simplesmente ficam.</p>
+            <p>Você me ouviu quando eu precisava. Não julgou. Esteve lá nas noites em que eu nem sabia explicar o que eu sentia.</p>
+            <p>"Espero que as consequências da vida não mudem nossa amizade."<br>Eu disse isso pra você uma vez. Ainda acredito.</p>
+            <p>Obrigado por ser família quando eu mais precisei.</p>
+            <p class="letter-sign">— Guilherme</p>
+          </div>
+        </div>
+
+        <div class="letter-photo reveal">
+          <img src="assets/img/tu.jpeg" alt="você" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ⑦ QUIZ -->
+    <section class="section section--cream" id="s-quiz">
+      <p class="section-tag">você me conhece?</p>
+      <div class="quiz-wrap">
+        <div id="quiz-container"></div>
+        <div id="quiz-result" class="quiz-result hidden"></div>
+        <p class="quiz-progress"><span id="q-num">1</span> / <span id="q-total"></span></p>
+      </div>
+    </section>
+
+    <!-- ⑧ CONTADOR -->
+    <section class="section" id="s-counter">
+      <p class="section-tag">tempo juntos</p>
+      <div class="counter-grid">
+        <div class="counter-item reveal" style="--ci:0">
+          <span class="counter-n" data-target="0">0</span>
+          <span class="counter-lbl">anos</span>
+        </div>
+        <div class="counter-item reveal" style="--ci:1">
+          <span class="counter-n" data-target="0">0</span>
+          <span class="counter-lbl">meses</span>
+        </div>
+        <div class="counter-item reveal" style="--ci:2">
+          <span class="counter-n" data-target="0">0</span>
+          <span class="counter-lbl">dias</span>
+        </div>
+        <div class="counter-item reveal" style="--ci:3">
+          <span class="counter-n" data-target="30000">0</span>
+          <span class="counter-lbl">mensagens</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑨ ESTRELAS -->
+    <section class="section section--cream" id="s-stars">
+      <p class="section-tag">o que você é pra mim</p>
+      <div class="stars-sky">
+        <div class="star reveal" data-q="Lealdade">✦</div>
+        <div class="star reveal" data-q="Presença">✦</div>
+        <div class="star reveal" data-q="Gentileza">✦</div>
+        <div class="star reveal" data-q="Coração puro">✦</div>
+        <div class="star reveal" data-q="Força">✦</div>
+        <div class="star reveal" data-q="Alegria">✦</div>
+        <div class="star reveal" data-q="Companheirismo">✦</div>
+      </div>
+      <p class="stars-hint">toque nas estrelas</p>
+    </section>
+
+    <!-- ⑩ CAPÍTULOS -->
+    <section class="section" id="s-book">
+      <p class="section-tag">nossa história em capítulos</p>
+      <div class="book-wrap">
+        <div class="book">
+          <div class="book-page active">
+            <span class="ch-label">Capítulo 1</span>
+            <h3 class="ch-title">A menina que conheci na escola</h3>
+            <p>Duas pessoas que talvez não deveriam ter se encontrado — e que ainda assim se encontraram. Às vezes a vida sabe mais do que a gente.</p>
+          </div>
+          <div class="book-page">
+            <span class="ch-label">Capítulo 2</span>
+            <h3 class="ch-title">As maratonas de Dexter</h3>
+            <p>Eu convencia, você topava. E a gente ficava horas assim — sem precisar de mais nada além da companhia um do outro. Ainda falta terminar.</p>
+          </div>
+          <div class="book-page">
+            <span class="ch-label">Capítulo 3</span>
+            <h3 class="ch-title">Quando percebi que você era família</h3>
+            <p>"Conto nos dedos as pessoas que realmente importam. E você é uma delas."</p>
+          </div>
+          <div class="book-page">
+            <span class="ch-label">Capítulo 4</span>
+            <h3 class="ch-title">Ainda estamos escrevendo</h3>
+            <p>Esse capítulo não tem fim ainda. E eu torço pra que não tenha tão cedo.</p>
+          </div>
+        </div>
+        <div class="book-nav">
+          <button id="book-prev" class="book-btn" disabled>←</button>
+          <span id="book-pg">1 / 4</span>
+          <button id="book-next" class="book-btn">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑪ FINAL -->
+    <section class="section section--dark" id="s-finale">
+      <div class="finale-wrap">
+        <p class="fin-line" data-d="0">Nem toda família nasce do mesmo sobrenome.</p>
+        <p class="fin-line" data-d="1200">Algumas nascem do tempo, da confiança</p>
+        <p class="fin-line" data-d="2400">e das pessoas que escolhem ficar.</p>
+        <p class="fin-line fin-name" data-d="4000">❤️ Feliz aniversário, Aline.</p>
+        <p class="fin-line fin-wish" data-d="5500">Que todos os seus sonhos encontrem o caminho até você.</p>
+      </div>
+      <div id="fin-hearts"></div>
+    </section>
+
+    <!-- SAUDADE -->
+    <section class="section" id="s-saudade">
+      <button id="btn-saudade" class="btn-saudade">Clique apenas quando sentir saudade.</button>
+      <div id="saudade-msg" class="saudade-msg hidden">
+        <p>Se você chegou até aqui, é porque queria reviver um pedacinho da nossa história.</p>
+        <p>E ela ainda está sendo escrita.</p>
+        <p>Independentemente do tempo ou da distância, sempre vou torcer pela sua felicidade.</p>
+        <p class="sad-sign">— Guilherme 💖</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>>
