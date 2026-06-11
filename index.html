@@ -18,7 +18,7 @@
     <div class="intro-content">
       <p class="intro-eyebrow">algo especial para você</p>
       <h1 class="intro-name">Aline</h1>
-      <p class="intro-sub">de alguém que tem muito orgulho de te chamar de irmã.</p>
+      <p class="intro-sub">de você que tem muito orgulho de te chamar de irmã.</p>
       <button id="btn-abrir" class="btn-open">✦ Abrir</button>
     </div>
   </section>
@@ -28,8 +28,22 @@
   ============================================================ -->
   <main id="main-site" class="hidden">
 
+    <!-- ✦ ABERTURA — antes dos momentos -->
+    <section class="section" id="s-abertura">
+      <div class="abertura-wrap">
+        <p class="abertura-data reveal">10 de junho</p>
+        <h2 class="abertura-titulo reveal">Hoje é o seu dia.</h2>
+        <p class="abertura-corpo reveal">
+          Não é fácil colocar em palavras o que você representa pra mim.<br>
+          mas enfim...
+        </p>
+        <div class="abertura-linha reveal"></div>
+        <p class="abertura-scroll reveal">role para baixo ↓</p>
+      </div>
+    </section>
+
     <!-- ① MOMENTOS — fotos 01, 06, 08, 09 -->
-    <section class="section" id="s-momentos">
+    <section class="section section--cream" id="s-momentos">
       <p class="section-tag">momentos</p>
       <div class="timeline-list">
 
@@ -39,7 +53,7 @@
           </div>
           <div class="tl-text-wrap">
             <span class="tl-date">2025</span>
-            <p class="tl-caption">a foto que virou memória.</p>
+            <p class="tl-caption">Nossa primeira foto juntos.</p>
           </div>
         </article>
 
@@ -49,7 +63,7 @@
           </div>
           <div class="tl-text-wrap">
             <span class="tl-date">2025</span>
-            <p class="tl-caption">a gente junto, de novo. como sempre.</p>
+            <p class="tl-caption">Eu querendo uma foto para postar no teu aniversário. kkkk</p>
           </div>
         </article>
 
@@ -59,7 +73,7 @@
           </div>
           <div class="tl-text-wrap">
             <span class="tl-date">2025</span>
-            <p class="tl-caption">aquela tarde que a gente não esquece.</p>
+            <p class="tl-caption">Sempre que sinto falta de você, pego essa foto .</p>
           </div>
         </article>
 
@@ -69,7 +83,7 @@
           </div>
           <div class="tl-text-wrap">
             <span class="tl-date">2025</span>
-            <p class="tl-caption">mais um capítulo. e ainda tem muita história.</p>
+            <p class="tl-caption">Fiquei tão feliz em ver que você tem esse quadro!!!!.</p>
           </div>
         </article>
 
@@ -77,8 +91,8 @@
     </section>
 
     <!-- ② POLAROIDS — fotos 02, 03, 04, 05, 07 -->
-    <section class="section section--cream" id="s-polaroids">
-      <p class="section-tag">instantes</p>
+    <section class="section" id="s-polaroids">
+      <p class="section-tag">Momentos</p>
       <div class="polaroid-grid">
 
         <div class="polaroid reveal" style="--rot:-3deg;--delay:0s">
@@ -86,11 +100,11 @@
           <p class="polaroid-caption"></p>
         </div>
 
-       <div class="polaroid reveal" style="--rot:-2deg;--delay:.28s">
+        <div class="polaroid reveal" style="--rot:-2deg;--delay:.28s">
           <img src="assets/img/07.jpeg" alt="" onerror="this.parentElement.classList.add('no-img')">
           <p class="polaroid-caption"></p>
         </div>
-        
+
         <div class="polaroid reveal" style="--rot:-1.5deg;--delay:.14s">
           <img src="assets/img/04.jpeg" alt="" onerror="this.parentElement.classList.add('no-img')">
           <p class="polaroid-caption"></p>
@@ -100,8 +114,6 @@
           <img src="assets/img/05.jpeg" alt="" onerror="this.parentElement.classList.add('no-img')">
           <p class="polaroid-caption"></p>
         </div>
-
-        
 
       </div>
     </section>
@@ -115,7 +127,7 @@
     </section>
 
     <!-- ④ MÚSICAS -->
-    <section class="section" id="s-musicas">
+    <section class="section section--cream" id="s-musicas">
       <p class="section-tag">músicas que me lembram você</p>
       <div class="tracks-list">
 
@@ -123,10 +135,10 @@
           <div class="track-info">
             <span class="track-artist">Lana Del Rey</span>
             <span class="track-name">Video Games</span>
-            <p class="track-why">essa toca e eu lembro de você. não sei explicar direito, mas é assim.</p>
+            <p class="track-why">é você aline.</p></p>
           </div>
           <button class="track-play" data-track="0" aria-label="Tocar Video Games">▶</button>
-          <audio data-audio="0" loop src="assets/music/lana.mp3"></audio>
+          <audio data-audio="0" src="assets/music/lana.mp3"></audio>
         </div>
 
         <div class="track-item reveal">
@@ -136,7 +148,7 @@
             <p class="track-why">distância não muda o que a gente construiu. essa música me lembra disso.</p>
           </div>
           <button class="track-play" data-track="1" aria-label="Tocar Distant Lover">▶</button>
-          <audio data-audio="1" loop src="assets/music/Marvin.mp3"></audio>
+          <audio data-audio="1" src="assets/music/Marvin.mp3"></audio>
         </div>
 
         <div class="track-item reveal">
@@ -146,12 +158,11 @@
             <p class="track-why">coloco tudo em risco. por você, sempre.</p>
           </div>
           <button class="track-play" data-track="2" aria-label="Tocar Target on My Chest">▶</button>
-          <audio data-audio="2" loop src="assets/music/brent.mp3"></audio>
+          <audio data-audio="2" src="assets/music/brent.mp3"></audio>
         </div>
 
       </div>
 
-      <!-- versos aparecem aqui -->
       <div id="ly-stage" class="ly-stage hidden">
         <p id="ly-verse" class="ly-verse"></p>
         <p id="ly-tl" class="ly-tl"></p>
@@ -159,44 +170,23 @@
     </section>
 
     <!-- ⑤ CONVERSAS -->
-    <section class="section section--cream" id="s-chat">
+    <section class="section" id="s-chat">
       <p class="section-tag">uma conversa que guardei</p>
       <div class="chat-wrap">
-
-        <!-- bolhas — você à direita -->
-        <div class="bubble bubble--me reveal-chat" data-delay="0">
-          falava pras meninas que sentia falta da sua amizade
-        </div>
-        <div class="bubble bubble--me reveal-chat" data-delay="400">
-          vou sempre estar aqui por você
-        </div>
-        <div class="bubble bubble--her reveal-chat" data-delay="900">
-          também amo nossa amizade 💖
-        </div>
-        <div class="bubble bubble--me reveal-chat" data-delay="1400">
-          espero que as consequências da vida não mude nossa amizade
-        </div>
-        <div class="bubble bubble--her reveal-chat" data-delay="1900">
-          eu também espero muito isso 🥺
-        </div>
-        <div class="bubble bubble--me reveal-chat" data-delay="2400">
-          amo ter sua amizade
-        </div>
-        <div class="bubble bubble--me reveal-chat" data-delay="2900">
-          você não sabe a falta que faz
-        </div>
-        <div class="bubble bubble--her reveal-chat" data-delay="3400">
-          você faz falta também 💕
-        </div>
-        <div class="bubble bubble--me reveal-chat" data-delay="3900">
-          queria muito estar ao seu lado hoje
-        </div>
-
+        <div class="bubble bubble--me reveal-chat" data-delay="0">falava pras meninas que sentia falta da sua amizade</div>
+        <div class="bubble bubble--me reveal-chat" data-delay="400">vou sempre estar aqui por você</div>
+        <div class="bubble bubble--her reveal-chat" data-delay="900">também amo nossa amizade 💖</div>
+        <div class="bubble bubble--me reveal-chat" data-delay="1400">espero que as consequências da vida não mude nossa amizade</div>
+        <div class="bubble bubble--her reveal-chat" data-delay="1900">eu também espero muito isso 🥺</div>
+        <div class="bubble bubble--me reveal-chat" data-delay="2400">amo ter sua amizade</div>
+        <div class="bubble bubble--me reveal-chat" data-delay="2900">você não sabe a falta que faz</div>
+        <div class="bubble bubble--her reveal-chat" data-delay="3400">você faz falta também 💕</div>
+        <div class="bubble bubble--me reveal-chat" data-delay="3900">queria muito estar ao seu lado hoje</div>
       </div>
     </section>
 
     <!-- ⑥ CARTA + me.jpeg e tu.jpeg -->
-    <section class="section" id="s-letter">
+    <section class="section section--cream" id="s-letter">
       <p class="section-tag">uma carta</p>
       <div class="letter-layout">
 
@@ -210,11 +200,11 @@
             <div class="env-body"><span class="env-hint">abrir?</span></div>
           </div>
           <div id="letter-content" class="letter-content hidden">
-            <p>Nem toda irmã compartilha o mesmo sangue.</p>
-            <p>Algumas aparecem de surpresa — às vezes por um caminho torto, cheio de idas e vindas — e simplesmente ficam.</p>
+            <p>Com esses últimos anos, aprendi que nem toda irmã compartilha o mesmo sangue.</p>
+            <p>Você apareceu de surpresa... com uma história que eu nunca imaginaria. mas ver como você se tornou parte da minha vida foi incrível.</p>
             <p>Você me ouviu quando eu precisava. Não julgou. Esteve lá nas noites em que eu nem sabia explicar o que eu sentia.</p>
-            <p>"Espero que as consequências da vida não mudem nossa amizade."<br>Eu disse isso pra você uma vez. Ainda acredito.</p>
-            <p>Obrigado por ser família quando eu mais precisei.</p>
+            <p>"Espero que as consequências da vida não mudem nossa amizade."<br>Você me disse isso pra mim e lembrarei sempre.</p>
+            <p>Obrigado por ser minha família quando eu mais precisei.</p>
             <p class="letter-sign">— Guilherme</p>
           </div>
         </div>
@@ -227,7 +217,7 @@
     </section>
 
     <!-- ⑦ QUIZ -->
-    <section class="section section--cream" id="s-quiz">
+    <section class="section" id="s-quiz">
       <p class="section-tag">você me conhece?</p>
       <div class="quiz-wrap">
         <div id="quiz-container"></div>
@@ -237,7 +227,7 @@
     </section>
 
     <!-- ⑧ CONTADOR -->
-    <section class="section" id="s-counter">
+    <section class="section section--cream" id="s-counter">
       <p class="section-tag">tempo juntos</p>
       <div class="counter-grid">
         <div class="counter-item reveal" style="--ci:0">
@@ -259,46 +249,45 @@
       </div>
     </section>
 
-    <!-- ⑨ ESTRELAS -->
-    <section class="section section--cream" id="s-stars">
-      <p class="section-tag">o que você é pra mim</p>
-      <div class="stars-sky">
-        <div class="star reveal" data-q="Lealdade">✦</div>
-        <div class="star reveal" data-q="Presença">✦</div>
-        <div class="star reveal" data-q="Gentileza">✦</div>
-        <div class="star reveal" data-q="Coração puro">✦</div>
-        <div class="star reveal" data-q="Força">✦</div>
-        <div class="star reveal" data-q="Alegria">✦</div>
-        <div class="star reveal" data-q="Companheirismo">✦</div>
-      </div>
-      <p class="stars-hint">toque nas estrelas</p>
-    </section>
+  <!-- ⑨ ESTRELAS -->
+  <section class="section section--cream" id="s-stars">
+    <p class="section-tag">o que você é pra mim</p>
+    <div class="stars-sky">
+      <div class="star reveal" data-q="Lealdade">✦</div>
+      <div class="star reveal" data-q="Presença">✦</div>
+      <div class="star reveal" data-q="Gentileza">✦</div>
+      <div class="star reveal" data-q="Coração puro">✦</div>
+      <div class="star reveal" data-q="Força">✦</div>
+      <div class="star reveal" data-q="Alegria">✦</div>
+      <div class="star reveal" data-q="Companheirismo">✦</div>
+    </div>
+    <p class="stars-hint">toque nas estrelas</p>
+  </section>
 
     <!-- ⑩ CAPÍTULOS -->
-    <section class="section" id="s-book">
+    <section class="section section--cream" id="s-book">
       <p class="section-tag">nossa história em capítulos</p>
       <div class="book-wrap">
         <div class="book">
           <div class="book-page active">
-            <span class="ch-label">Capítulo 1</span>
-            <h3 class="ch-title">A menina que conheci na escola</h3>
-            <p>Duas pessoas que talvez não deveriam ter se encontrado — e que ainda assim se encontraram. Às vezes a vida sabe mais do que a gente.</p>
-          </div>
-          <div class="book-page">
-            <span class="ch-label">Capítulo 2</span>
-            <h3 class="ch-title">As maratonas de Dexter</h3>
-            <p>Eu convencia, você topava. E a gente ficava horas assim — sem precisar de mais nada além da companhia um do outro. Ainda falta terminar.</p>
-          </div>
-          <div class="book-page">
-            <span class="ch-label">Capítulo 3</span>
-            <h3 class="ch-title">Quando percebi que você era família</h3>
-            <p>"Conto nos dedos as pessoas que realmente importam. E você é uma delas."</p>
-          </div>
-          <div class="book-page">
-            <span class="ch-label">Capítulo 4</span>
-            <h3 class="ch-title">Ainda estamos escrevendo</h3>
-            <p>Esse capítulo não tem fim ainda. E eu torço pra que não tenha tão cedo.</p>
-          </div>
+          <span class="ch-label">Capítulo 1</span>
+          <h3 class="ch-title">A menina que conheci na escola</h3>
+          <p>A gente se encontrou de um jeito estranho, como às vezes acontece com as coisas que ficam. Não foi planejado, Foi melhor do que isso.</p>
+        </div>
+        <div class="book-page">
+          <span class="ch-label">Capítulo 2</span>
+          <h3 class="ch-title">As maratonas de Dexter</h3>
+          <p>Horas na mesma tela, tardes e noites, nós, assintindo. Tem gente que a gente conhece há anos e nunca chega nesse ponto. A gente chegou rápido.</p>
+        </div>
+        <div class="book-page">
+          <span class="ch-label">Capítulo 3</span>
+          <h3 class="ch-title">Quando percebi que você era família</h3>
+          <p>Não foi um momento só. Foi se acumulando cada conversa, cada vez que você estava lá sem eu precisar pedir. Até que virou certeza.</p>
+        </div>
+        <div class="book-page">
+          <span class="ch-label">Capítulo 4</span>
+          <h3 class="ch-title">Ainda estamos escrevendo</h3>
+          <p>Esse capítulo não tem última página ainda. E enquanto depender de mim, não vai ter tão cedo.</p>
         </div>
         <div class="book-nav">
           <button id="book-prev" class="book-btn" disabled>←</button>
@@ -335,4 +324,4 @@
 
   <script src="script.js"></script>
 </body>
-</html>>
+</html>
